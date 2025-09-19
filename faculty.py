@@ -126,7 +126,7 @@ class FacultyManager:
 			self._remove_faculty_references(name)
 
 		return {
-			'added': sorted([n for n in new_names - old_names if n is not None]),
+			'added': sorted(list(new_names - old_names)),
 			'removed': sorted(list(removed)),
 		}
 
